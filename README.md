@@ -1,6 +1,6 @@
-# 📊 Proyecto Semana 1 – Análisis de Ventas con SQL + PySpark
+# 📊 Proyecto – Análisis de Ventas con SQL + PySpark
 
-Este proyecto forma parte de mi plan de aprendizaje en **Big Data (Semana 1)**.  
+Este proyecto forma parte de mi portafolio en **Big Data**.  
 Integra **SQL Server (CTEs y subqueries)** y **PySpark (window functions)** sobre un dataset de ventas.
 
 ---
@@ -46,6 +46,19 @@ Descargar y colocar en `data/raw/sales_data.csv`.
 ---
 
 ## 🛠️ Instrucciones
+
+### 0. Crear o vincular variables de entorno (.env)
+
+Antes de ejecutar los scripts, crea un archivo `.env` en la raíz del proyecto con las siguientes variables (ajusta las rutas según tu entorno):
+
+```
+DATA_INPUT_PATH=./data/raw/dataStore.csv
+DATA_OUTPUT_ORDER_CUSTOMER=./data/processed/customer_sales
+DATA_OUTPUT_TOP_PRODUCTS=./data/processed/top_products
+DATA_OUTPUT_MONTHLY_MEDIA=./data/processed/monthly_media
+```
+
+Esto permite que los scripts accedan correctamente a los datos de entrada y salida.
 
 ### 1. Crear entorno virtual e instalar dependencias
 ```bash
